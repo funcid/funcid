@@ -1,10 +1,10 @@
 [LinkedIn](https://www.linkedin.com/in/artyom-tsaryuk-989993276/) · [Telegram](https://t.me/funcid)
 
-### Product Engineer · MIPT Master's (IT Product Development)
+### Staff Engineer · MIPT Master's (IT Product Development)
 
 **6+ years** shipping end-to-end products in fintech — architecture, delivery, mentoring. Led backend for **digital currency (CBDC)** and **instant payments (FPS)** at national scale: cross-border transfers, QR & terminal payments, B2B acquiring. Comfortable owning the full loop — product thinking, APIs, reliability, AI-assisted development.
 
-**Open to** product engineer, backend, and fintech roles · remote-friendly
+**Open to** staff / senior backend and fintech roles · remote-friendly
 
 ---
 

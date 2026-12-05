@@ -1,10 +1,10 @@
 [LinkedIn](https://www.linkedin.com/in/artyom-tsaryuk-989993276/) · [Telegram](https://t.me/funcid)
 
-### Lead Backend Engineer · Fintech · MIPT Master's (IT Product Development)
+### Product Engineer · MIPT Master's (IT Product Development)
 
-**5+ years** shipping regulated payment systems and high-load backends — from architecture and delivery to mentoring and hiring. Currently building **digital currency (CBDC)** and **instant payments (FPS)** at MWS.
+**6+ years** shipping end-to-end products in fintech — architecture, delivery, mentoring. Led backend for **digital currency (CBDC)** and **instant payments (FPS)** at national scale: cross-border transfers, QR & terminal payments, B2B acquiring. Comfortable owning the full loop — product thinking, APIs, reliability, AI-assisted development.
 
-**Open to** backend, platform, and fintech roles · remote-friendly
+**Open to** product engineer, backend, and fintech roles · remote-friendly
 
 ---
 
@@ -13,7 +13,7 @@
 **Active**
 
 - **[funcfund](https://github.com/funcid/funcfund)** · personal savings & finance tracking
-- **[mipt-masters-coursework](https://github.com/funcid/mipt-masters-coursework)** · MIPT master's, IT product development
+- **[mipt-masters-coursework](https://github.com/funcid/mipt-masters-coursework)** · MIPT master's (2025–2027), IT product development
 
 **Backend & infrastructure**
 

@@ -27,6 +27,7 @@
 
 - **[metro-in-tandem](https://github.com/funcid/metro-in-tandem)** · hackathon winner, Digital Transformation League 2024
 - **[meteo-service](https://github.com/funcid/meteo-service)** · Arduino → Spring → Android weather stack
+- **[func-terminals](https://github.com/funcid/func-terminals)** · EMV contactless lab reader (Arduino + PN532)
 - **[oppelganger](https://github.com/Oppelganger)** · video chat with a digital twin (LLM, TTS, lip sync)
 - **[museum](https://github.com/cristalix-developers/museum)** · paleontologist economic simulator
 - **[takiwadai](https://github.com/funcid/takiwadai)** · competitive olympiad problem-solving platform
